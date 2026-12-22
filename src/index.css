@@ -1,0 +1,26 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Golos Text Variable', 'Segoe UI', system-ui, sans-serif;
+
+  --color-pipe: #d9652b;
+  --color-pipe-dark: #a8430f;
+  --color-pipe-soft: #fcefe7;
+
+  --color-ink: #1d2b33;
+  --color-muted: #56666f;
+  --color-line: #d8dfe2;
+  --color-canvas: #eff3f4;
+  --color-done: #1c7050;
+  --color-done-soft: #e4f2ec;
+}
+
+@layer base {
+  body {
+    @apply bg-canvas font-sans text-ink antialiased;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-pipe);
+    outline-offset: 2px;
+  }
+}
